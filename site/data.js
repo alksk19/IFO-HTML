@@ -1,7 +1,7 @@
 // Automatisch erzeugt von R/build_data.R — nicht von Hand bearbeiten.
 // Erneuern mit: Rscript R/build_data.R
 window.SITE_DATA = {
-  "generated": "2026-12-27T14:44:14+0000",
+  "generated": "2026-12-28T18:02:14+0000",
   "stand": "2026-10",
   "standImportklima": "2026-09",
   "datasets": {
